@@ -1,0 +1,19 @@
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+/home/desktop-52/.rvm/rubies/ruby-3.3.0/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-h4x2fn sitelibdir\=./.gem.20250331-23981-h4x2fn clean
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-h4x2fn sitelibdir\=./.gem.20250331-23981-h4x2fn
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-h4x2fn sitelibdir\=./.gem.20250331-23981-h4x2fn install
+/usr/bin/install -m 0755 debug.so ./.gem.20250331-23981-h4x2fn/debug
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/debug-1.10.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-h4x2fn sitelibdir\=./.gem.20250331-23981-h4x2fn clean

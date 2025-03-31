@@ -1,0 +1,18 @@
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+/home/desktop-52/.rvm/rubies/ruby-3.3.0/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-7005pm sitelibdir\=./.gem.20250331-23981-7005pm clean
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-7005pm sitelibdir\=./.gem.20250331-23981-7005pm
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-7005pm sitelibdir\=./.gem.20250331-23981-7005pm install
+/usr/bin/install -m 0755 stringio.so ./.gem.20250331-23981-7005pm
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/stringio-3.1.6/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-7005pm sitelibdir\=./.gem.20250331-23981-7005pm clean

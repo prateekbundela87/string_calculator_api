@@ -1,0 +1,26 @@
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.7.7/ext/websocket-driver
+/home/desktop-52/.rvm/rubies/ruby-3.3.0/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.7.7/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-nhhptr sitelibdir\=./.gem.20250331-23981-nhhptr clean
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.7.7/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-nhhptr sitelibdir\=./.gem.20250331-23981-nhhptr
+compiling websocket_mask.c
+websocket_mask.c: In function ‘Init_websocket_mask’:
+websocket_mask.c:26:6: warning: old-style function definition [-Wold-style-definition]
+   26 | void Init_websocket_mask()
+      |      ^~~~~~~~~~~~~~~~~~~
+websocket_mask.c: At top level:
+cc1: warning: unrecognized command line option ‘-Wno-self-assign’
+cc1: warning: unrecognized command line option ‘-Wno-parentheses-equality’
+cc1: warning: unrecognized command line option ‘-Wno-constant-logical-operand’
+linking shared-object websocket_mask.so
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.7.7/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-nhhptr sitelibdir\=./.gem.20250331-23981-nhhptr install
+/usr/bin/install -m 0755 websocket_mask.so ./.gem.20250331-23981-nhhptr
+
+current directory: /home/desktop-52/incubyte/string_calculator_api-main/vendor/bundle/ruby/3.3.0/gems/websocket-driver-0.7.7/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20250331-23981-nhhptr sitelibdir\=./.gem.20250331-23981-nhhptr clean
